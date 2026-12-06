@@ -237,6 +237,7 @@ FROM fact_orders
 GROUP BY order_status
 ORDER BY total_orders DESC;
 ```
+ ![Orders by status](docs/count_order_status.png)
 
 **Top 10 product categories by revenue**
 
