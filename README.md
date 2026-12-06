@@ -269,7 +269,7 @@ Add screenshots here to show the pipeline working:
 
 | Spark UI (`localhost:8080`) | Tables in PostgreSQL |
 |---|---|
-| `![Spark UI](docs/spark_ui.png)` | `![Tables](docs/postgres_tables.png)` |
+| ![Spark UI](docs/spark_ui.png) | ![Tables](docs/postgres_tables.png) |
 
 ## 🧰 Troubleshooting
 
