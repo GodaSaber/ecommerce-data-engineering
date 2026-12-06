@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Generated Spark data
+Ingestion/bronze/
+Ingestion/silver/
+
+# Original datasets
+dataset/*
+!dataset/.gitkeep
+!dataset/README.md
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
