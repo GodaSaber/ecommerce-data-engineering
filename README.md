@@ -251,6 +251,7 @@ GROUP BY category
 ORDER BY revenue DESC
 LIMIT 10;
 ```
+![Top 10 product categories by revenue](docs/Top_10_product_categories_by_revenue.png)
 
 **Average review score by month**
 
